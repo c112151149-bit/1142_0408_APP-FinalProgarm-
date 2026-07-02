@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "524808580043",
+    "project_id": "flowerapp-617b3",
+    "storage_bucket": "flowerapp-617b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524808580043:android:ea32730b87e360d9b1244e",
+        "android_client_info": {
+          "package_name": "com.example.final1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlZg1IeYRqC6AER9L8IlSW4yGseQWQ3Bw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
